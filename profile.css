@@ -1,0 +1,79 @@
+.rootdiv{
+    width: 500px;
+    margin: auto;
+    height: 650px;
+    background-color: bisque;
+    margin-left: auto;
+}
+.header{
+    background-color: rgb(230, 230, 241) ;
+    height: 150px;
+    text-align: center;
+    font-size: xx-small;
+}
+
+.body{
+    height: auto;
+    background-color: aliceblue;
+    padding: 10px;
+    font-size: small;
+    
+    
+}
+.footer{
+    background-color: rgb(230, 230, 241);
+    padding: 5px;
+}
+
+
+.image{ 
+    height: 50px;
+    width: 50px; 
+    border-radius: 50%;
+    border-color: blue;
+    border: solid;
+    
+}
+
+
+.name, .name{
+    height: 5px;
+
+}
+
+.about{
+   
+    background-color: beige;
+    border-radius:10px;
+    padding: 10px;
+}
+
+.skills{
+    background-color: beige;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+    .skillinner{
+    padding: 10px;
+}
+.diffskills{
+    background-color: skyblue;
+    margin: 5px;
+    padding: 5px;
+}
+
+
+.professionals{
+    background-color: beige;
+    border-radius: 10px;  
+}
+.proff{
+    padding: 10px;
+}
+.footercontent{
+    text-align: center;
+}
+.h5{
+    display: inline;
+}
